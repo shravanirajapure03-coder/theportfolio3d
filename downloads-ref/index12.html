@@ -1,0 +1,247 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shravani Ganesh Rajapure | Aspiring AI Engineer</title>
+<meta name="claude:search" content="Personal portfolio website of Shravani Ganesh Rajapure, a first-year B.Tech AI and ML student at NIAT, Alard University, Pune. Scroll through a dark futuristic page with a 3D neural sphere, education timeline, skills, an ESP32 IoT project, certificates and a contact section. Also called a developer portfolio or resume site.">
+<meta name="description" content="Portfolio of Shravani Ganesh Rajapure, aspiring AI Engineer and B.Tech AI & ML student at NIAT, Alard University, Pune.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%A7%A0%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#050505;--navy:#080d1b;--blue:#3b82f6;--purple:#a855f7;--cyan:#22d3ee;--tx:#f4f6fb;--mu:#9aa4b8;--card:rgba(255,255,255,.05);--bd:rgba(255,255,255,.12);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,var(--bg),var(--navy) 50%,var(--bg));color:var(--tx);font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+#bg{position:fixed;inset:0;z-index:0;pointer-events:none}
+#glow{position:fixed;width:420px;height:420px;margin:-210px;border-radius:50%;background:radial-gradient(circle,rgba(99,102,241,.22),transparent 65%);pointer-events:none;z-index:1;left:50%;top:30%}
+body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background-image:linear-gradient(rgba(59,130,246,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(59,130,246,.05) 1px,transparent 1px);background-size:56px 56px}
+nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:12px 5%;background:rgba(5,5,5,.6);backdrop-filter:blur(14px);border-bottom:1px solid var(--bd)}
+nav b{background:linear-gradient(90deg,var(--blue),var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav div{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none}
+nav a{color:var(--mu);text-decoration:none;font-size:.85rem;white-space:nowrap}nav a:hover{color:var(--cyan)}
+section{position:relative;z-index:2;max-width:1100px;margin:auto;padding:100px 5%;perspective:1200px}
+
+h1{font-size:clamp(1.9rem,4.6vw,3.7rem);line-height:1.05;margin:0 0 12px;background:linear-gradient(90deg,#fff,var(--cyan),var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 40px rgba(99,102,241,.4);animation:pulse 4s ease-in-out infinite}
+@keyframes pulse{50%{filter:drop-shadow(0 0 18px rgba(168,85,247,.55))}}
+h2{font-size:clamp(1.6rem,4vw,2.6rem);margin:0 0 8px;background:linear-gradient(90deg,var(--blue),var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mu);margin:0 0 36px;max-width:640px}
+.role{font-size:1.2rem;color:var(--cyan)}.typed{min-height:1.8em;font-size:1.15rem}.typed:after{content:"|";animation:bl 1s infinite}@keyframes bl{50%{opacity:0}}
+.tag{font-style:italic;color:var(--mu);max-width:620px}
+.btns{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:22px}
+.btn{padding:12px 26px;border-radius:999px;border:1px solid var(--bd);color:var(--tx);text-decoration:none;cursor:pointer;font:inherit;background:var(--card);transition:.3s}
+.btn.p{background:linear-gradient(90deg,var(--blue),var(--purple));border:0;box-shadow:0 0 24px rgba(99,102,241,.5)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 0 28px rgba(34,211,238,.45)}
+.scroll{margin-top:36px;width:24px;height:40px;border:2px solid var(--mu);border-radius:14px;position:relative}.scroll:after{content:"";position:absolute;left:9px;top:7px;width:4px;height:8px;border-radius:2px;background:var(--cyan);animation:sc 1.6s infinite}@keyframes sc{to{transform:translateY(14px);opacity:0}}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:22px;backdrop-filter:blur(12px);transition:transform .2s,box-shadow .3s,border-color .3s;transform-style:preserve-3d}
+.card:hover{border-color:var(--cyan);box-shadow:0 0 30px rgba(34,211,238,.25)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.about{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:48px;align-items:center}.about-t h3{font-size:1.5rem;margin:0 0 4px;letter-spacing:.5px}.about-t .role2{color:var(--cyan);margin:0}.about-t .note{margin:0 0 16px}.about-t .btns{justify-content:flex-start;margin-top:22px}.about-t .btn{padding:10px 20px;font-size:.9rem}.profile-photo-frame{width:100%;max-width:320px;margin:0 auto;padding:8px;border-radius:22px;border:2px solid var(--cyan);background:rgba(255,255,255,.08);backdrop-filter:blur(10px);box-shadow:0 0 0 1px rgba(168,85,247,.7),0 0 40px rgba(59,130,246,.45),0 0 80px rgba(168,85,247,.3);overflow:hidden;animation:flt 6s ease-in-out infinite;transition:transform .15s}.profile-photo-frame img{width:100%;height:auto;display:block;object-fit:contain;object-position:center;border-radius:14px;background:#fff}@keyframes flt{50%{translate:0 -10px}}.hero{min-height:100vh;display:flex;align-items:center;max-width:1200px;padding-top:110px}.hero-in{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px;align-items:center;width:100%}.hero-t{text-align:left;text-shadow:0 2px 18px #050505}.hero-t .btns{justify-content:flex-start}
+.slot{aspect-ratio:4/5;border-radius:20px;border:2px dashed var(--bd);display:grid;place-items:center;text-align:center;color:var(--mu);padding:16px;font-size:.85rem;background:linear-gradient(135deg,rgba(59,130,246,.15),rgba(168,85,247,.15));cursor:default}
+.slot.w{aspect-ratio:16/9}.slot.c{aspect-ratio:4/3;cursor:zoom-in}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{padding:6px 14px;border-radius:999px;border:1px solid var(--bd);background:var(--card);font-size:.85rem;animation:fl 4s ease-in-out infinite}
+.chips span:nth-child(2n){animation-delay:-1.5s}.chips span:nth-child(3n){animation-delay:-3s}
+@keyframes fl{50%{transform:translateY(-5px)}}
+.ic{font-size:1.8rem}
+.card a.l{color:inherit;text-decoration:none;display:block}
+.cp{margin-top:8px;font-size:.8rem;background:none;border:1px solid var(--bd);color:var(--cyan);border-radius:8px;padding:4px 10px;cursor:pointer}
+.tl{position:relative;padding-left:34px;border-left:2px solid;border-image:linear-gradient(var(--blue),var(--purple)) 1}
+.tl .card{margin-bottom:26px;position:relative}
+.tl .card:before{content:"";position:absolute;left:-44px;top:26px;width:16px;height:16px;border-radius:50%;background:var(--cyan);box-shadow:0 0 16px var(--cyan)}
+.num{font-size:2rem;font-weight:700;color:var(--cyan)}
+.proj{display:grid;grid-template-columns:1.1fr 1fr;gap:24px}
+.tech{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.tech span{padding:4px 12px;border-radius:8px;background:rgba(59,130,246,.18);border:1px solid rgba(59,130,246,.4);font-size:.82rem}
+.circ{width:100%;height:100%;min-height:220px}
+.circ path{stroke:var(--cyan);stroke-width:2;fill:none;stroke-dasharray:8 10;animation:dash 3s linear infinite}@keyframes dash{to{stroke-dashoffset:-72}}
+.circ rect,.circ circle{fill:#0b1226;stroke:var(--purple);stroke-width:2}.circ text{fill:var(--tx);font-size:12px;text-anchor:middle;font-family:inherit}
+.badge{display:inline-block;padding:3px 12px;border-radius:999px;font-size:.78rem;font-weight:700}
+.gold{background:linear-gradient(90deg,#f5c542,#b8860b);color:#1a1200}.silver{background:linear-gradient(90deg,#e5e7eb,#9ca3af);color:#111}
+.feat{border:1px solid var(--purple);animation:gl 3s ease-in-out infinite}@keyframes gl{50%{box-shadow:0 0 40px rgba(168,85,247,.5)}}
+.vision{text-align:center}.vision h3{font-size:clamp(1.4rem,4vw,2.4rem);margin:10px 0}
+form{display:grid;gap:12px;margin-top:24px}
+input,textarea{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--bd);background:rgba(255,255,255,.06);color:var(--tx);font:inherit}
+input:focus,textarea:focus{outline:2px solid var(--cyan)}
+.note{font-size:.82rem;color:var(--mu)}
+footer{position:relative;z-index:2;text-align:center;padding:50px 5% 70px;border-top:1px solid var(--bd);color:var(--mu)}
+footer b{color:var(--tx);display:block;font-size:1.2rem}
+.flinks{display:flex;gap:16px;justify-content:center;margin:14px 0}.flinks a{color:var(--cyan)}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.88);display:none;place-items:center;padding:20px;cursor:zoom-out}.lb.on{display:grid}
+.lb div{max-width:780px;width:100%;aspect-ratio:4/3;border:2px dashed var(--bd);border-radius:16px;display:grid;place-items:center;text-align:center;padding:20px;background:var(--navy)}
+.lb img{max-width:100%;max-height:90vh;border-radius:12px}
+.pic{width:100%;border-radius:14px;display:block;cursor:zoom-in;margin-bottom:12px;transition:transform .6s}.pic:hover{transform:scale(1.03)}.campus{display:grid;grid-template-columns:1.4fr 1fr;gap:14px;padding:12px;border-color:var(--purple);overflow:hidden}.campus figure{margin:0;overflow:hidden;border-radius:14px}.campus img{height:100%;object-fit:cover;margin:0}.campus figcaption{font-size:.8rem;color:var(--mu);padding:6px 2px}@media(max-width:760px){.campus{grid-template-columns:1fr}}.lb{overflow:auto;align-items:start}.lb img{margin:0 auto 14px;display:block;max-width:900px;width:100%}#lbc{display:block;aspect-ratio:auto;border:0;background:none;max-width:900px;padding:0}.rv{opacity:0;transform:translateY(50px) rotateX(14deg);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+#top{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:20;width:44px;height:44px;border-radius:50%;border:1px solid var(--bd);background:var(--card);color:var(--cyan);cursor:pointer;backdrop-filter:blur(10px)}
+@media(max-width:1000px){.profile-photo-frame{max-width:270px}.about,.hero-in{gap:28px}}@media(max-width:760px){.about,.proj,.hero-in{grid-template-columns:1fr}.hero-in{text-align:center}.hero-t,.about-t{text-align:center}.hero-t .btns,.about-t .btns,.about-t .chips{justify-content:center}.hero-t .scroll{margin-left:auto;margin-right:auto}.hero-p,.about-p{order:-1}.profile-photo-frame{max-width:240px}.hero{padding-top:90px}.slot{max-width:260px;margin:auto}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas><div id="glow"></div>
+<nav><b>SGR</b><div><a href="#about">About</a><a href="#connect">Connect</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#workshops">Workshops</a><a href="#certs">Certificates</a><a href="#vision">Vision</a><a href="#contact">Contact</a></div></nav>
+
+<section class="hero" id="home">
+<div class="hero-in"><div class="hero-t">
+<h1>SHRAVANI GANESH RAJAPURE</h1>
+<div class="role">Aspiring AI Engineer | B.Tech AI &amp; ML Student</div>
+<div class="typed" id="typed" aria-live="off"></div>
+<p class="tag">“Turning Curiosity Into Code, and Ideas Into Intelligent Solutions.”</p>
+<p class="sub" style="margin-bottom:0">First-year B.Tech student at NIAT – NxtWave of Innovation in Advanced Technologies, Alard University, Pune.</p>
+<div class="btns"><a class="btn p" href="#about">Explore My Journey</a><a class="btn" href="#contact">Contact Me</a></div>
+<div class="scroll" aria-label="Scroll down"></div>
+</div>
+<div class="hero-p"><div class="profile-photo-frame tiltp"><img data-i="profile" alt="Portrait of Shravani Ganesh Rajapure" width="800" height="1067"></div></div>
+</div>
+</section>
+
+<section id="about" class="rv">
+<h2>About Me</h2><p class="sub">Beyond the Code – Who Am I?</p>
+<div class="about">
+<div class="about-t card"><h3>SHRAVANI GANESH RAJAPURE</h3><p class="role2">First-Year B.Tech Student – AI &amp; ML</p><p class="note">NIAT, Alard University, Pune</p>
+<p>I am a passionate first-year B.Tech student specializing in Artificial Intelligence and Machine Learning at NIAT, Alard University, Pune. I am interested in exploring the world of Artificial Intelligence, Python programming, Generative AI, Web Development, and Internet of Things. I enjoy learning new technologies and transforming innovative ideas into real-world projects. My goal is to become an AI Engineer and build intelligent solutions that make a meaningful impact.</p>
+<div class="chips"><span>Python</span><span>AI</span><span>Machine Learning</span><span>Generative AI</span><span>Web Dev</span><span>IoT</span><span>ESP32</span></div>
+<div class="btns"><a class="btn p" href="#contact">Contact Me</a><a class="btn" href="https://www.linkedin.com/in/shravani-rajapure-a2421542b/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/shravanirajapure03-coder" target="_blank" rel="noopener">GitHub</a><a class="btn" href="mailto:shravanirajapure03@gmail.com">Email</a></div></div>
+<div class="about-p"><div class="profile-photo-frame tiltp"><img data-i="profile" alt="Portrait of Shravani Ganesh Rajapure" width="800" height="1067" loading="lazy"></div></div>
+</div></section>
+
+<section id="connect" class="rv">
+<h2>Connect With Me</h2><p class="sub">Find me on these platforms.</p>
+<div class="grid">
+<div class="card tilt"><div class="ic">✉️</div><a class="l" href="mailto:shravanirajapure03@gmail.com"><b>Email</b><br><span class="note">shravanirajapure03@gmail.com</span></a><button class="cp" data-copy="shravanirajapure03@gmail.com">Copy email</button></div>
+<div class="card tilt"><div class="ic">💼</div><a class="l" href="https://www.linkedin.com/in/shravani-rajapure-a2421542b/" target="_blank" rel="noopener"><b>LinkedIn</b><br><span class="note">shravani-rajapure</span></a></div>
+<div class="card tilt"><div class="ic">🐙</div><a class="l" href="https://github.com/shravanirajapure03-coder" target="_blank" rel="noopener"><b>GitHub</b><br><span class="note">shravanirajapure03-coder</span></a></div>
+<div class="card tilt"><div class="ic">📞</div><a class="l" href="tel:+917248978403"><b>Phone</b><br><span class="note">+91 7248978403</span></a></div>
+</div></section>
+
+<section id="education" class="rv">
+<h2>My Academic Journey</h2><p class="sub">From school to AI &amp; ML.</p>
+<div class="tl">
+<div class="card tilt"><b>10th Standard</b><br><span class="note">Maharashtra SSC Board · Mahatma Gandhi Vidyalaya Junior College, Manchar</span><div class="num" data-n="87.40">0</div></div>
+<div class="card tilt"><b>12th Standard</b><br><span class="note">Sri Chaitanya Junior College, Pune</span><div class="num" data-n="66.17">0</div></div>
+<div class="card tilt"><b>Current: B.Tech (First Year)</b><br><span class="note">Artificial Intelligence and Machine Learning · NIAT – NxtWave of Innovation in Advanced Technologies · Alard University, Pune</span></div>
+</div></section>
+
+<section id="college" class="rv">
+<h2>Where My Technology Journey Begins</h2><p class="sub">Alard University, Pune – The place where I am building my foundation in Artificial Intelligence, Machine Learning, and emerging technologies.</p>
+<div class="card tilt campus"><figure><img class="pic" data-i="block" alt="Alard Institutes building, Pune"><figcaption>Alard campus, Pune</figcaption></figure><figure><img class="pic" data-i="gate" alt="Alard University Pune entrance gate at night"><figcaption>Main entrance, Alard University Pune</figcaption></figure></div>
+<p style="text-align:center;color:var(--cyan)">NIAT – NxtWave of Innovation in Advanced Technologies</p>
+</section>
+
+<section id="skills" class="rv">
+<h2>Technologies I’m Exploring</h2><p class="sub">Learning areas and developing skills.</p>
+<div class="grid">
+<div class="card tilt"><div class="ic">🐍</div><b>Python Programming</b></div>
+<div class="card tilt"><div class="ic">🧠</div><b>Artificial Intelligence</b></div>
+<div class="card tilt"><div class="ic">📈</div><b>Machine Learning</b></div>
+<div class="card tilt"><div class="ic">✨</div><b>Generative AI</b></div>
+<div class="card tilt"><div class="ic">🌐</div><b>Web Development</b></div>
+<div class="card tilt"><div class="ic">📄</div><b>HTML</b></div>
+<div class="card tilt"><div class="ic">🎨</div><b>CSS</b></div>
+<div class="card tilt"><div class="ic">📡</div><b>IoT and ESP32</b></div>
+<div class="card tilt"><div class="ic">🛠️</div><b>Real-World Project Development</b></div>
+</div></section>
+
+<section id="projects" class="rv">
+<h2>Ideas Into Reality</h2><p class="sub">Featured project</p>
+<div class="proj card tilt" style="border-color:var(--blue)">
+<div><h3 style="margin-top:0">Smart IoT Monitoring and Automation System</h3>
+<p>Developed an IoT-based monitoring and automation project using ESP32, a DHT11 sensor, and a 4-channel relay module. The project enables temperature monitoring and control of electrical appliances through Arduino IoT Cloud.</p>
+<div class="tech"><span>ESP32 DevKit V1</span><span>DHT11 Temperature Sensor</span><span>4-Channel Relay Module</span><span>Arduino IoT Cloud</span><span>Arduino IDE</span></div>
+<ul><li>Temperature monitoring</li><li>Light control</li><li>Fan control</li><li>Motor control</li><li>Cloud-based monitoring and automation</li></ul></div>
+<svg class="circ" viewBox="0 0 300 240" role="img" aria-label="Circuit diagram: DHT11 and relay connected to ESP32 and cloud">
+<path d="M70 50H150V100"/><path d="M150 140V190H70"/><path d="M150 120H240"/><path d="M240 120V60"/>
+<rect x="20" y="32" width="100" height="36" rx="8"/><text x="70" y="55">DHT11</text>
+<rect x="100" y="100" width="100" height="40" rx="8"/><text x="150" y="125">ESP32</text>
+<rect x="20" y="172" width="100" height="36" rx="8"/><text x="70" y="195">4-Ch Relay</text>
+<rect x="190" y="24" width="100" height="36" rx="8"/><text x="240" y="47">IoT Cloud</text>
+</svg></div></section>
+
+<section id="workshops" class="rv">
+<h2>Learning Beyond the Classroom</h2><p class="sub">Hosted by the Robotics and Advanced Technologies Team of NIAT.</p>
+<div class="grid">
+<div class="card tilt"><img class="pic" data-g="gesture" alt="Gesture Tech Workshop certificate" tabindex="0"><h3>GESTURE TECH WORKSHOP</h3><span class="note">Certificate of Participation · 03/09/2026</span></div>
+<div class="card tilt"><img class="pic" data-g="iot" alt="IoT Workshop certificate" tabindex="0"><h3>IOT WORKSHOP</h3><span class="note">Certificate of Appreciation · 02/11/2026</span></div>
+</div></section>
+
+<section id="certs" class="rv">
+<h2>Milestones of My Learning Journey</h2><p class="sub">FutureSkills Prime / Nasscom certificates · Issued 11/12/2026</p>
+<div class="grid">
+<div class="card tilt"><img class="pic" data-g="gen" alt="Gen AI Certification Program certificate" tabindex="0"><h3>Gen AI Certification Program</h3><span class="badge gold">Gold</span> <span class="note">Assessment Score: 95%</span></div>
+<div class="card tilt"><img class="pic" data-g="full" alt="Full Stack Web Development certificate" tabindex="0"><h3>Full Stack Web Development Hybrid Training Program</h3><span class="badge gold">Gold</span> <span class="note">Assessment Score: 73%</span></div>
+<div class="card tilt"><img class="pic" data-g="py" alt="Python course certificate" tabindex="0"><h3>Course on Python</h3><span class="badge silver">Silver</span> <span class="note">Assessment Score: 66%</span></div>
+</div></section>
+
+<section id="future" class="rv">
+<h2>My Commitment to Continuous Learning</h2><p class="sub">Featured FutureSkills assessment certificate.</p>
+<div class="card feat tilt"><img class="pic" data-g="future" alt="FutureSkills Python Programming for Artificial Intelligence certificate" tabindex="0"><h3>Python Programming for Artificial Intelligence</h3><span class="badge gold">Gold</span> <span class="note">Assessment Score: 78% · Issued 11/12/2026 · ID FSP/2026/12/10574671</span></div>
+</section>
+
+<section id="vision" class="rv vision">
+<h2>The Future I’m Building</h2>
+<h3>Dream Big. Learn Continuously. Build Intelligently.</h3>
+<p class="sub" style="margin:auto">My vision is to become a skilled AI Engineer, explore emerging technologies, develop innovative AI-powered applications, and build solutions that solve real-world problems.</p>
+</section>
+
+<section id="contact" class="rv">
+<h2>Let’s Build Something Amazing Together</h2>
+<p class="sub">Have an idea, project, or opportunity? I’d love to connect, collaborate, and learn together.</p>
+<div class="grid" style="margin-bottom:10px">
+<a class="btn" href="mailto:shravanirajapure03@gmail.com">✉️ shravanirajapure03@gmail.com</a>
+<a class="btn" href="https://www.linkedin.com/in/shravani-rajapure-a2421542b/" target="_blank" rel="noopener">💼 LinkedIn</a>
+<a class="btn" href="https://github.com/shravanirajapure03-coder" target="_blank" rel="noopener">🐙 GitHub</a>
+<a class="btn" href="tel:+917248978403">📞 +91 7248978403</a></div>
+<form id="cf"><input name="n" placeholder="Name" aria-label="Name" required><input name="e" type="email" placeholder="Email" aria-label="Email" required><input name="s" placeholder="Subject" aria-label="Subject" required><textarea name="m" rows="5" placeholder="Message" aria-label="Message" required></textarea>
+<button class="btn p" type="submit">Open in my email app</button>
+<p class="note">No email backend is connected yet, so this form does not send messages by itself. It opens your email app with the message prepared. A service such as Formspree or EmailJS can be added later.</p></form>
+</section>
+
+<footer><b>SHRAVANI GANESH RAJAPURE</b>Aspiring AI Engineer | B.Tech AI &amp; ML Student
+<p><i>“Learning Today. Innovating Tomorrow.”</i></p>
+<div class="flinks"><a href="mailto:shravanirajapure03@gmail.com">Email</a><a href="https://www.linkedin.com/in/shravani-rajapure-a2421542b/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/shravanirajapure03-coder" target="_blank" rel="noopener">GitHub</a></div>
+© <span id="yr"></span> Shravani Ganesh Rajapure</footer>
+<button id="top" aria-label="Back to top">↑</button>
+<div class="lb" id="lb" role="dialog" aria-label="Certificate preview" title="Click to close"><div id="lbc"></div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+var IMG={"profile": "/assets/images/profile.jpg", "gesture": ["/assets/images/gesture-tech-workshop-p1.jpg"], "iot": ["/assets/images/iot-workshop-p1.jpg"], "gate": "/assets/images/alard-gate.jpg", "block": "/assets/images/alard-campus.jpg", "future": ["/assets/images/futureskills-python-ai-p1.jpg", "/assets/images/futureskills-python-ai-p2.jpg", "/assets/images/futureskills-python-ai-p3.jpg"], "full": ["/assets/images/futureskills-full-stack-p1.jpg", "/assets/images/futureskills-full-stack-p2.jpg"], "gen": ["/assets/images/futureskills-gen-ai-p1.jpg", "/assets/images/futureskills-gen-ai-p2.jpg"], "py": ["/assets/images/futureskills-python-p1.jpg", "/assets/images/futureskills-python-p2.jpg", "/assets/images/futureskills-python-p3.jpg", "/assets/images/futureskills-python-p4.jpg"]};
+document.getElementById('yr').textContent=new Date().getFullYear();
+// typing
+var w=['Aspiring AI Engineer','Python Developer','Generative AI Enthusiast','Web Developer','IoT Project Builder'],wi=0,ci=0,del=false,te=document.getElementById('typed');
+(function t(){var s=w[wi];ci+=del?-1:1;te.textContent=s.slice(0,ci);var d=del?35:75;if(!del&&ci==s.length){del=true;d=1300}else if(del&&ci==0){del=false;wi=(wi+1)%w.length;d=300}setTimeout(t,d)})();
+// reveal + counters
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-n]').forEach(function(n){var to=parseFloat(n.dataset.n),s=performance.now();(function f(now){var p=Math.min((now-s)/1400,1);n.textContent=(to*p).toFixed(2)+'%';if(p<1)requestAnimationFrame(f)})(s)});io.unobserve(e.target)})},{threshold:.15});
+document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
+// tilt
+document.querySelectorAll('.tilt').forEach(function(c){c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='perspective(800px) rotateY('+x*10+'deg) rotateX('+-y*10+'deg)'});c.addEventListener('mouseleave',function(){c.style.transform=''})});
+document.querySelectorAll('.tiltp').forEach(function(c){c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='perspective(900px) rotateY('+x*6+'deg) rotateX('+-y*6+'deg)'});c.addEventListener('mouseleave',function(){c.style.transform=''})});
+// glow
+var g=document.getElementById('glow'),mx=0,my=0;
+addEventListener('mousemove',function(e){g.style.left=e.clientX+'px';g.style.top=e.clientY+'px';mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+// copy
+document.querySelectorAll('.cp').forEach(function(b){b.onclick=function(){var v=b.dataset.copy,ok=function(){b.textContent='Copied!';setTimeout(function(){b.textContent='Copy email'},1600)};try{navigator.clipboard.writeText(v).then(ok,function(){b.textContent=v})}catch(x){b.textContent=v}}});
+// lightbox
+var lb=document.getElementById('lb'),lbc=document.getElementById('lbc');
+document.querySelectorAll('[data-i]').forEach(function(e){e.src=IMG[e.dataset.i]});
+document.querySelectorAll('[data-g]').forEach(function(e){var p=IMG[e.dataset.g];e.src=p[0];var o=function(){lbc.innerHTML=p.map(function(s,i){return '<img src="'+s+'" alt="'+e.alt+' page '+(i+1)+'">'}).join('');lb.classList.add('on');lb.scrollTop=0};e.onclick=o;e.onkeydown=function(ev){if(ev.key=='Enter')o()}});
+lb.onclick=function(){lb.classList.remove('on')};addEventListener('keydown',function(e){if(e.key=='Escape')lb.classList.remove('on')});
+// form
+document.getElementById('cf').onsubmit=function(e){e.preventDefault();var f=e.target;location.href='mailto:shravanirajapure03@gmail.com?subject='+encodeURIComponent(f.s.value)+'&body='+encodeURIComponent(f.m.value+'\n\nFrom: '+f.n.value+' ('+f.e.value+')')};
+document.getElementById('top').onclick=function(){scrollTo({top:0,behavior:'smooth'})};
+// 3D
+if(!window.THREE||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+var cv=document.getElementById('bg'),r=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true}),sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(55,1,.1,100);cam.position.z=7;
+var grp=new THREE.Group();sc.add(grp);
+var ico=new THREE.Mesh(new THREE.IcosahedronGeometry(2,2),new THREE.MeshBasicMaterial({color:0x6366f1,wireframe:true,transparent:true,opacity:.35}));grp.add(ico);
+var nodes=new THREE.Points(ico.geometry,new THREE.PointsMaterial({color:0x22d3ee,size:.07}));grp.add(nodes);
+var core=new THREE.Mesh(new THREE.SphereGeometry(.9,24,24),new THREE.MeshBasicMaterial({color:0xa855f7,transparent:true,opacity:.25}));grp.add(core);
+var fl=[];[[0x3b82f6,-4,2],[0xa855f7,4.5,-1],[0x22d3ee,-5,-2.5]].forEach(function(a,i){var m=new THREE.Mesh(i?new THREE.OctahedronGeometry(.4):new THREE.TorusGeometry(.35,.12,8,20),new THREE.MeshBasicMaterial({color:a[0],wireframe:true}));m.position.set(a[1],a[2],-1);sc.add(m);fl.push(m)});
+var N=700,pg=new THREE.BufferGeometry(),pa=new Float32Array(N*3);for(var i=0;i<N*3;i++)pa[i]=(Math.random()-.5)*30;pg.setAttribute('position',new THREE.BufferAttribute(pa,3));
+var pts=new THREE.Points(pg,new THREE.PointsMaterial({color:0x8b9cff,size:.03,transparent:true,opacity:.7}));sc.add(pts);
+function rs(){var W=innerWidth,H=innerHeight;r.setPixelRatio(Math.min(devicePixelRatio,1.5));r.setSize(W,H,false);cam.aspect=W/H;cam.updateProjectionMatrix();grp.position.x=W>1000?.9:0}
+rs();addEventListener('resize',rs);
+var t0=0;(function a(){t0+=.01;var y=Math.min(scrollY/innerHeight,3);grp.rotation.y=t0*.5+mx*1.2;grp.rotation.x=my*.8+y*.4;grp.scale.setScalar(Math.max(.5,1-y*.25));grp.position.y=y*1.2;core.scale.setScalar(1+Math.sin(t0*3)*.08);pts.rotation.y=t0*.05+y*.1;fl.forEach(function(m,i){m.rotation.x=t0*(i+1);m.rotation.y=t0*.7;m.position.y+=Math.sin(t0*2+i)*.003});r.render(sc,cam);requestAnimationFrame(a)})();
+})();
+</script>
+</body>
+</html>

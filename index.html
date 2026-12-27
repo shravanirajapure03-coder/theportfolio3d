@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akshay Sunil Bhor — Student Developer · AI / ML &amp; Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Akshay Sunil Bhor — first-year B.Tech Computer Science & Artificial Intelligence student at NIAT × ALARD University, Pune. Building across AI/ML, Python, computer vision, full-stack web development and IoT."
+  />
+  <meta name="theme-color" content="#05060a" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Akshay Sunil Bhor — Student Developer · AI / ML" />
+  <meta
+    property="og:description"
+    content="Building useful things at the intersection of AI, software & the physical world."
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d14'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='28' fill='%23f4f5f7'%3EAB%3Ctspan fill='%23ff6b3d'%3E.%3C/tspan%3E%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Full-Screen Smooth Scroll-Animation Canvas (74 cleaned frames) -->
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="canvas-scrim" aria-hidden="true"></div>
+  <div class="canvas-grain" aria-hidden="true"></div>
+
+  <div class="page-shell">
+    <!-- Sticky Header -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand" aria-label="Akshay Bhor Home">
+          <span class="brand-mark">AB</span>
+          <span class="brand-name">Akshay Bhor<span>.</span></span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#home" class="active">Home</a>
+          <a href="#work">Work</a>
+          <a href="#capabilities">Skills</a>
+          <a href="#about">About</a>
+          <a href="#certificates">Certificates</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#contact" class="btn btn-primary btn-sm header-cta-desktop">Let’s talk</a>
+          <button
+            id="mobile-menu-btn"
+            class="mobile-menu-btn"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="scroll-progress" aria-hidden="true"></div>
+    </header>
+
+    <!-- Mobile Nav Drawer -->
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+      <div class="mobile-nav-list">
+        <a href="#home">Home</a>
+        <a href="#work">Work</a>
+        <a href="#capabilities">Skills</a>
+        <a href="#about">About</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <main id="main-content">
+      <!-- 1. HERO (open over the live scroll-animation portrait) -->
+      <section id="home" class="hero container">
+        <div class="hero-content">
+          <span class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Student Developer · AI / ML · Open to Internship Opportunities
+          </span>
+
+          <h1 class="hero-title">
+            Building useful things at the intersection of <em class="accent">AI</em>, software &amp; the physical world.
+          </h1>
+
+          <p class="hero-copy">
+            I’m Akshay — a first-year Computer Science &amp; AI student at NIAT × ALARD University. I build hands-on projects across AI-powered applications, computer vision, full-stack web development and connected devices.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#work" class="btn btn-primary">Explore my work →</a>
+            <a href="#contact" class="btn btn-ghost">Let’s connect</a>
+            <div class="hero-socials">
+              <a class="btn-link" href="https://github.com/akshaydev-lab" target="_blank" rel="noreferrer">View GitHub ↗</a>
+              <a class="btn-link" href="https://www.linkedin.com/in/akshay-bhor-a2a9333b7" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="hero-facts" aria-label="Quick facts">
+            <div>
+              <span class="fact-label">Education</span>
+              <span class="fact-value">B.Tech First Year</span>
+            </div>
+            <div>
+              <span class="fact-label">Institution</span>
+              <span class="fact-value">NIAT × ALARD University</span>
+            </div>
+            <div>
+              <span class="fact-label">Location</span>
+              <span class="fact-value">Pune, India</span>
+            </div>
+            <div>
+              <span class="fact-label">Focus</span>
+              <span class="fact-value">AI / ML, Python, IoT</span>
+            </div>
+          </div>
+
+          <a href="#work" class="scroll-cue" aria-label="Scroll to selected work">
+            <span class="scroll-cue-line" aria-hidden="true"></span>
+            Scroll to explore
+          </a>
+        </div>
+      </section>
+
+      <!-- 2. SELECTED WORK -->
+      <section id="work" class="section container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Selected Work</span>
+          <h2 class="section-title">Six hands-on builds across AI, web &amp; hardware.</h2>
+          <p class="section-subtitle">
+            Each card uses original concept artwork created for this portfolio. Open any project for engineering notes, hardware details and exact supplied links.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" type="button" data-filter="all">All (6)</button>
+          <button class="filter-btn" type="button" data-filter="ai">AI &amp; Gen AI</button>
+          <button class="filter-btn" type="button" data-filter="iot">IoT &amp; Embedded</button>
+          <button class="filter-btn" type="button" data-filter="vision">Computer Vision</button>
+          <button class="filter-btn" type="button" data-filter="fullstack">Full-Stack</button>
+        </div>
+
+        <div id="projects-grid" class="projects-grid"></div>
+      </section>
+
+      <!-- 3. CAPABILITIES -->
+      <section id="capabilities" class="section container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Capabilities</span>
+          <h2 class="section-title">Tools &amp; technologies I build with.</h2>
+          <p class="section-subtitle">
+            Grouped honestly by domain — no invented proficiency percentages or inflated metrics.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card glass-panel reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <h3>Programming</h3>
+            </div>
+            <div class="chip-list">
+              <span class="chip">Python</span>
+              <span class="chip">C++ (Arduino)</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass-panel reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3m-3.6-6.4-2.1 2.1M7.7 16.3l-2.1 2.1m12.8 0-2.1-2.1M7.7 7.7 5.6 5.6"/></svg>
+              </div>
+              <h3>AI &amp; Computer Vision</h3>
+            </div>
+            <div class="chip-list">
+              <span class="chip">Generative AI</span>
+              <span class="chip">Gemini API</span>
+              <span class="chip">OpenCV</span>
+              <span class="chip">MediaPipe</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass-panel reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              </div>
+              <h3>Frontend</h3>
+            </div>
+            <div class="chip-list">
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">React</span>
+              <span class="chip">TypeScript</span>
+              <span class="chip">Tailwind CSS</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass-panel reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+              </div>
+              <h3>Backend &amp; Data</h3>
+            </div>
+            <div class="chip-list">
+              <span class="chip">Supabase</span>
+              <span class="chip">PostgreSQL</span>
+              <span class="chip">InsForge</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass-panel reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 1v3m6-3v3M9 20v3m6-3v3M1 9h3m-3 6h3m16-6h3m-3 6h3"/></svg>
+              </div>
+              <h3>IoT &amp; Embedded</h3>
+            </div>
+            <div class="chip-list">
+              <span class="chip">ESP32</span>
+              <span class="chip">Sensors</span>
+              <span class="chip">Relay Modules</span>
+              <span class="chip">Arduino IDE</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass-panel reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              </div>
+              <h3>Tools</h3>
+            </div>
+            <div class="chip-list">
+              <span class="chip">Git</span>
+              <span class="chip">GitHub</span>
+              <span class="chip">VS Code</span>
+              <span class="chip">Vercel</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. ABOUT & EDUCATION -->
+      <section id="about" class="section container">
+        <div class="section-header reveal">
+          <span class="eyebrow">About &amp; Education</span>
+          <h2 class="section-title">Student developer focused on practical builds.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-main glass-panel reveal">
+            <div class="about-profile-row">
+              <div class="profile-frame">
+                <img
+                  src="assets/akshay-profile.webp"
+                  alt="Portrait of Akshay Sunil Bhor"
+                  loading="lazy"
+                />
+              </div>
+              <div>
+                <h3 class="about-name">Akshay Sunil Bhor</h3>
+                <p class="about-role">Aspiring AI / ML Engineer · Student Builder</p>
+                <p class="about-location">Manchar, Pune, Maharashtra, India</p>
+              </div>
+            </div>
+
+            <p class="about-text">
+              I’m a student developer exploring how software and hardware can solve practical problems. I enjoy building, testing and improving projects that connect AI, web applications, embedded systems and real-world use cases.
+            </p>
+
+            <div class="edu-card">
+              <span class="edu-badge">Current Education · First Year</span>
+              <h3 class="edu-title">B.Tech — Computer Science &amp; Artificial Intelligence</h3>
+              <p class="edu-inst">NIAT × ALARD University, Pune</p>
+              <p class="edu-meta">
+                Current focus: Python, AI fundamentals, web development, computer vision and IoT.
+              </p>
+            </div>
+          </div>
+
+          <div class="campus-panel glass-panel reveal">
+            <div class="campus-hero-photo">
+              <img
+                src="assets/alard-campus-gate-evening.webp"
+                alt="Evening view of the ALARD University Pune main gate"
+                loading="lazy"
+              />
+              <span class="campus-caption">ALARD campus</span>
+            </div>
+            <div class="campus-strip">
+              <div class="campus-thumb">
+                <img
+                  src="assets/alard-campus-building.webp"
+                  alt="ALARD Institutes academic building"
+                  loading="lazy"
+                />
+              </div>
+              <div class="campus-thumb">
+                <img
+                  src="assets/alard-campus-gate-day.webp"
+                  alt="Daytime view of the ALARD University Pune entrance gate"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. CERTIFICATIONS -->
+      <section id="certificates" class="section container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Credentials</span>
+          <h2 class="section-title">Verified certifications &amp; workshop credentials.</h2>
+          <p class="section-subtitle">
+            Preview any certificate directly inside this page or open the original unaltered PDF/image file.
+          </p>
+        </div>
+
+        <div id="certs-grid" class="certs-grid"></div>
+      </section>
+
+      <!-- 6. CONTACT -->
+      <section id="contact" class="section container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Contact</span>
+          <h2 class="section-title">Have an idea worth building?</h2>
+          <p class="section-subtitle">
+            I’m open to learning opportunities, project collaborations and AI / software development internships.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info glass-panel reveal">
+            <div class="contact-list">
+              <div class="contact-row">
+                <a class="contact-row-main" href="mailto:bhorakshay146@gmail.com">
+                  <span class="contact-row-label">Email</span>
+                  <span class="contact-row-value">bhorakshay146@gmail.com</span>
+                </a>
+                <button id="copy-email-btn" class="copy-btn" type="button">Copy</button>
+              </div>
+
+              <a class="contact-row" href="tel:+917249558414">
+                <span class="contact-row-main">
+                  <span class="contact-row-label">Phone</span>
+                  <span class="contact-row-value">+91 7249558414</span>
+                </span>
+                <span class="icon-link">Call ↗</span>
+              </a>
+
+              <a class="contact-row" href="https://akshay-ai-tools.online" target="_blank" rel="noreferrer">
+                <span class="contact-row-main">
+                  <span class="contact-row-label">Platform</span>
+                  <span class="contact-row-value">akshay-ai-tools.online</span>
+                </span>
+                <span class="icon-link">Visit ↗</span>
+              </a>
+            </div>
+
+            <div class="social-pills">
+              <a class="btn btn-ghost btn-sm" href="https://www.linkedin.com/in/akshay-bhor-a2a9333b7" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+              <a class="btn btn-ghost btn-sm" href="https://github.com/akshaydev-lab" target="_blank" rel="noreferrer">GitHub ↗</a>
+              <a class="btn btn-primary btn-sm" href="mailto:bhorakshay146@gmail.com">Email me →</a>
+            </div>
+          </div>
+
+          <div class="contact-form-panel glass-panel reveal">
+            <form id="contact-form" class="contact-form">
+              <div class="form-field">
+                <label for="cf-name">Your name</label>
+                <input id="cf-name" type="text" placeholder="e.g. Rohan Patil" autocomplete="name" />
+              </div>
+              <div class="form-field">
+                <label for="cf-email">Your email</label>
+                <input id="cf-email" type="email" placeholder="you@example.com" autocomplete="email" />
+              </div>
+              <div class="form-field">
+                <label for="cf-message">Message</label>
+                <textarea id="cf-message" required placeholder="Tell me about the project, collaboration, or opportunity..."></textarea>
+              </div>
+              <button class="btn btn-primary" type="submit">Open in email client →</button>
+              <p class="form-note">
+                Frontend-only form: submitting opens your default email client prefilled to bhorakshay146@gmail.com.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <span class="brand-mark">AB</span>
+          <span class="footer-copy">Designed &amp; built by Akshay Bhor · <span id="year"></span></span>
+        </div>
+
+        <div class="footer-links">
+          <a href="https://www.linkedin.com/in/akshay-bhor-a2a9333b7" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://github.com/akshaydev-lab" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="mailto:bhorakshay146@gmail.com">Email</a>
+          <button id="back-to-top" class="btn btn-ghost btn-sm" type="button">Back to top ↑</button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Accessible Modal (Projects & Certificate Preview) -->
+  <div id="modal-backdrop" class="modal-backdrop" aria-hidden="true">
+    <div
+      id="modal-dialog"
+      class="modal-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+    >
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
